@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy New Year 2027 ✨ | stranxicc</title>
+
+  <!-- WhatsApp / Social Link Preview -->
+  <meta property="og:title" content="Happy New Year 2027 ✨🎉" />
+  <meta property="og:description" content="Naye saal ki dher saari shubhkamnayein! Tap karein aur apna New Year surprise dekhein." />
+  <meta property="og:type" content="website" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&family=Plus+Jakarta+Sans:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="fireworksCanvas"></canvas>
+
+  <main class="container">
+    <header class="top-badge">
+      <span class="dot"></span>
+      <span>Special Wish by <strong>stranxicc</strong></span>
+    </header>
+
+    <section class="hero-card">
+      <p class="subtitle">WELCOME TO</p>
+      <h1 class="year-title">
+        <span class="glow-text">2027</span>
+      </h1>
+      <h2 class="greeting-heading">Happy New Year! 🎉</h2>
+
+      <!-- Live Countdown -->
+      <div class="countdown-box" id="countdownBox">
+        <div class="time-unit">
+          <span id="days">00</span>
+          <small>Days</small>
+        </div>
+        <div class="time-unit">
+          <span id="hours">00</span>
+          <small>Hours</small>
+        </div>
+        <div class="time-unit">
+          <span id="minutes">00</span>
+          <small>Mins</small>
+        </div>
+        <div class="time-unit">
+          <span id="seconds">00</span>
+          <small>Secs</small>
+        </div>
+      </div>
+
+      <div class="live-banner hidden" id="liveBanner">
+        🎆 2027 Aa Gaya! Naye Saal Ki Badhai! 🎆
+      </div>
+
+      <!-- Wish Category Tabs -->
+      <div class="mood-tabs" role="tablist">
+        <button class="tab-btn active" data-category="special">✨ Special</button>
+        <button class="tab-btn" data-category="friends">🤝 Friends</button>
+        <button class="tab-btn" data-category="family">❤️ Family</button>
+        <button class="tab-btn" data-category="goals">🚀 Hustle</button>
+      </div>
+
+      <!-- Wish Display Box -->
+      <div class="wish-box">
+        <p id="wishText">
+          Naya saal aapki life mein nayi khushiyan, acchi health aur bade milestones lekar aaye. Purani tensions chhodo aur 2027 ko best year banao! ✨
+        </p>
+        <button class="shuffle-btn" id="nextWishBtn" type="button">
+          🔄 Next Wish
+        </button>
+      </div>
+
+      <!-- Action Buttons -->
+      <div class="actions">
+        <button class="btn btn-whatsapp" id="whatsappShareBtn" type="button">
+          📲 Share on WhatsApp
+        </button>
+        <button class="btn btn-secondary" id="copyLinkBtn" type="button">
+          🔗 Copy Link
+        </button>
+      </div>
+
+      <button class="btn btn-celebrate" id="celebrateBtn" type="button">
+        🎆 Tap for Fireworks
+      </button>
+    </section>
+
+    <footer class="channel-footer">
+      <p>Made with ❤️ by <strong>stranxicc</strong></p>
+      <a
+        href="https://whatsapp.com/channel/0029VbFJGoeHltYAy2rxib0x"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="channel-link"
+      >
+        Join stranxicc WhatsApp Channel →
+      </a>
+    </footer>
+  </main>
+
+  <div class="toast" id="toast">Link copy ho gaya! Ab kisi ko bhi bhejein ✨</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
